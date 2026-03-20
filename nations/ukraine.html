@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ukraine — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="spain.html">← Prev</a><a class="nav-a" href="poland.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇺🇦</span>
+  <div class="sub-tag">Eastern Europe</div>
+  <h1>Ukraine</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Kyiv</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">41.1 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">603,550 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Ukrainian Hryvnia (₴)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Ukrainian</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">200 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1991</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Eastern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Ukraine's black soil (chernozem) covers 25% of the world's most fertile agricultural land.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Ukraine</h2>
+  <p>Ukraine is Europe's second-largest country by area (after Russia) and one of its most strategically significant. Its name means "borderland" in the old Slavic languages, reflecting its historical position as a crossroads between East and West, between steppe nomads and settled farmers, between the Byzantine Orthodox Christian tradition and the Latin Catholic world. This geography has made Ukraine both a richly diverse and deeply contested land throughout its long and turbulent history.</p>
+<p>Ukraine's fertile black soil — the chernozem — is among the richest agricultural land on Earth, covering approximately 25% of the world's most productive soil. Ukraine produces enormous quantities of wheat, corn, sunflowers (it is the world's largest producer of sunflower oil), barley and rapeseed, making it one of the world's most important food exporters — often called the breadbasket of Europe. The Carpathian Mountains in the west and the Crimean Peninsula in the south add geographic diversity to a country largely composed of vast, rolling plains crossed by great rivers including the Dnieper, Dniester, Donets and Danube.</p>
+<p>Kyiv, the capital, is one of Europe's oldest cities, founded according to legend in the 5th century CE and serving as the capital of Kievan Rus — the medieval state from which both Russia and Ukraine trace their origins — in the 9th to 13th centuries. The Cathedral of Saint Sophia (1037), a UNESCO World Heritage Site, is one of Europe's oldest and most beautiful churches, its interior covered in original Byzantine mosaics and frescoes of extraordinary quality. The Kyiv Pechersk Lavra (Monastery of the Caves), founded in 1051, is one of the most sacred sites of Eastern Orthodox Christianity and a UNESCO World Heritage Site.</p>
+<p>Ukrainian culture is rich and distinctive. Ukrainian folk art — its embroidery (vyshyvanka) with intricate floral and geometric patterns is perhaps the country's most internationally recognised symbol — its pysanky (decorated Easter eggs), its kobzar (blind travelling bards who sang epic poems) and its traditions of polyphonic choral singing reflect a culture of extraordinary depth. Ukrainian literature produced Taras Shevchenko (1814–1861), the national poet who wrote passionately in Ukrainian at a time when the language was suppressed by both Russian and Austrian authorities, and Lesya Ukrainka, one of the greatest female poets in European literature.</p>
+<p>The 20th century was catastrophic for Ukraine. The Holodomor of 1932–33, in which an estimated 3.5 to 7 million Ukrainians starved to death as a result of Soviet collectivisation policies and the deliberate confiscation of grain, remains one of the century's great tragedies and is recognised as genocide by many countries. Ukraine suffered catastrophically in World War II, with approximately 6–8 million deaths. In 1986, the Chernobyl nuclear power plant explosion — the world's worst nuclear accident — occurred in northern Ukraine, contaminating a vast area. The Chernobyl Exclusion Zone has become a haunting but remarkable destination for a growing number of visitors interested in this unique chapter of modern history.</p>
+<p>Ukraine declared independence from the Soviet Union on 24 August 1991. The Orange Revolution of 2004 and the Euromaidan Revolution of 2014 demonstrated Ukrainians' strong desire for democratic governance and European integration. Russia's annexation of Crimea in 2014, followed by Russia's full-scale invasion on 24 February 2022, thrust Ukraine to the centre of world affairs. Ukraine's resistance — epitomised by President Volodymyr Zelensky's decision to remain in Kyiv despite enormous personal risk — captured global admiration and drew unprecedented international support. The war has caused terrible destruction and suffering, but has also forged a powerful and renewed sense of Ukrainian national identity.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Ukraine" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

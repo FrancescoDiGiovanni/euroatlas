@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Malta — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="montenegro.html">← Prev</a><a class="nav-a" href="iceland.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇲🇹</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Malta</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Valletta</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">540,000</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">316 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Maltese, English</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">19 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1964</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Malta's megalithic temples are the world's oldest free-standing stone structures — older than the pyramids.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Malta</h2>
+  <p>Malta is a tiny Mediterranean archipelago of just 316 square kilometres — the size of a medium-sized city — situated 93 kilometres south of Sicily and 288 kilometres north of Africa, at the narrowest point of the Mediterranean Sea. Despite its tiny size, Malta is one of the most historically layered places on Earth — a place where temples older than Stonehenge stand beside Phoenician harbours, Roman villas, Arab fortifications, Norman palaces, Knights' Hospitaller bastions, baroque churches and British colonial barracks, all compressed into an island that can be driven across in 30 minutes.</p>
+<p>The megalithic temples of Malta are one of the world's most extraordinary archaeological treasures. The Ħaġar Qim and Mnajdra temple complexes, built between 3600 and 2500 BCE from enormous blocks of coralline limestone, are the world's oldest free-standing stone structures — older than Stonehenge by a thousand years, older than the pyramids of Giza by approximately 500 years. Their builders — a mysterious Neolithic people about whom little is known — constructed temples of remarkable architectural sophistication, perfectly oriented to catch the first rays of sunrise or sunset on the solstices, decorated with spiral carvings and containing carved stone altars and ritual deposits. The Hypogeum of Hal Saflieni, an underground mortuary temple cut from solid rock and used for approximately 1,000 years, is even more extraordinary — a labyrinthine series of chambers decorated with red ochre spirals that seem to anticipate abstract art by 5,000 years.</p>
+<p>The Maltese language is one of the world's most linguistically fascinating: the only Semitic language written in the Latin alphabet, and arguably one of the most linguistically complex languages in Europe. Its core grammar and approximately 40% of its vocabulary is Arabic (specifically North African Arabic from the period of Arab rule, 870–1090 CE), but it contains substantial layers of Sicilian Romance, Norman French and English vocabulary added over subsequent centuries. The result is a language where the same sentence might contain words of Arabic, Italian and English origin — a living linguistic record of Malta's extraordinary history.</p>
+<p>The Knights of St John (Knights Hospitaller, later Knights of Malta) ruled Malta from 1530 to 1798. Their greatest achievement was the defence of Malta during the Great Siege of 1565, when an Ottoman fleet of approximately 40,000 men besieged the island for four months, only to be repulsed by a garrison of fewer than 700 Knights and their Maltese allies — one of the most dramatic military engagements of the 16th century, celebrated across Christendom as the salvation of Europe. In its aftermath, the Knights built Valletta — named after Grand Master Jean Parisot de Valette — as one of Europe's first fully planned cities, built to a grid plan from scratch. Valletta became Europe's smallest capital city by area (just 0.55 square kilometres) and is a UNESCO World Heritage Site.</p>
+<p>Malta's role in World War II was as dramatic as anything in its ancient history. From 1940 to 1942, Malta endured one of the most sustained aerial bombardments of the war — more bombs were dropped on Malta in two years than on London during the entire Blitz. The island's strategic position, as a base for Allied operations in North Africa and the Mediterranean, made it a target of enormous importance. In recognition of its collective bravery, King George VI awarded Malta the George Cross in April 1942 — the only time a collective group (rather than an individual) has received this award. The Cross is depicted on the Maltese flag to this day.</p>
+<p>According to the Acts of the Apostles, St Paul was shipwrecked on Malta in approximately 60 CE and converted the islanders to Christianity — making Malta one of the earliest Christian communities in the world, a connection the Maltese take seriously. The Grotto of St Paul in Rabat and the Cathedral of St Paul in Mdina (the ancient walled capital) commemorate this founding event. Mdina itself — a silent, almost car-free walled medieval city of baroque palaces and Norman-Arab architecture perched on a ridge above the Maltese plain — is one of the most atmospheric places in the Mediterranean, offering panoramic views of the entire island in every direction.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Malta" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

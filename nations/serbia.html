@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Serbia — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="switzerland.html">← Prev</a><a class="nav-a" href="denmark.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇷🇸</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Serbia</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Belgrade</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">6.8 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">77,474 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Serbian Dinar (RSD)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Serbian</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">66 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">2006</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Nikola Tesla, who invented AC electricity powering the modern world, was born in Serbia.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Serbia</h2>
+  <p>Serbia is a landlocked Balkan country with a complex and turbulent 20th-century history, a rich cultural tradition and a capital city — Belgrade — that has been destroyed and rebuilt over 40 times throughout history, sitting at the strategically crucial confluence of the Danube and Sava rivers. Serbia occupies the central position in the Balkans, sharing borders with Hungary, Romania, Bulgaria, North Macedonia, Kosovo, Bosnia and Herzegovina, Croatia and Montenegro, making it one of Europe's most connected — and historically contested — crossroads.</p>
+<p>The medieval Serbian kingdom reached its peak under Emperor Stefan Dušan (1331–1355), who ruled an empire stretching from the Danube to the Aegean and from the Adriatic to Thessaloniki, briefly making Serbia the dominant power in the Balkans. The Battle of Kosovo on 28 June 1389, in which Serbian Prince Lazar's army was defeated by the Ottomans and both commanders were killed, became a defining moment of Serbian national identity — commemorated in an extraordinary cycle of epic oral poetry passed down for centuries, in which figures like Prince Lazar, the traitor Vuk Branković and the heroic knight Miloš Obilić became archetypes of Serbian national mythology.</p>
+<p>Serbia produced Nikola Tesla (1856–1943), one of the most important inventors in human history. Tesla's development of the alternating current (AC) electrical system — in a fierce commercial rivalry with Thomas Edison's direct current — became the foundation of the modern electrical grid that powers the entire world. His contributions to radio technology, the induction motor and numerous other electrical innovations were fundamental to the 20th century's technological revolution. Tesla was born in Smiljan (modern-day Croatia) to a Serbian family and spent much of his career in the United States, but is claimed with immense pride by Serbia.</p>
+<p>Novak Djokovic, born in Belgrade in 1987, is arguably the greatest tennis player in the history of the game, having won more Grand Slam singles titles than any other player in history (24 as of 2024) and reaching world number one for the most weeks ever recorded. His extraordinary career has made him a figure of massive national pride in Serbia and a global sports icon. Belgrade's vibrant café culture, its riverside floating clubs (splavovi) and its exceptionally lively nightlife (the city has been ranked among Europe's best nightlife destinations) reflect a city that has always found ways to celebrate life despite its turbulent history.</p>
+<p>Serbia's landscape ranges from the fertile Pannonian Plain in the north — one of Europe's most productive agricultural regions — to the dramatic mountains and gorges of the south. The Iron Gates (Đerdap) gorge on the Danube border with Romania is one of Europe's most dramatic river landscapes and contains the Roman Emperor Trajan's bridge and the extraordinary Lepenski Vir Mesolithic settlement (6500 BCE), one of the oldest known planned settlements in the world. The Đavolja Varoš (Devil's Town) in southern Serbia is an extraordinary geological phenomenon of 202 earth pyramids topped with stone caps. The Uvac river canyon, with its extraordinary meander loops and its colony of Griffon vultures — one of the largest in Europe — is one of Serbia's most spectacular natural attractions.</p>
+<p>Serbian cuisine is hearty and flavourful, reflecting Balkan, Ottoman and Central European influences. Ćevapčići (grilled minced meat sausages, the quintessential Serbian street food), pljeskavica (grilled meat patty), sarma (stuffed cabbage in sour cream), ajvar (roasted red pepper relish), gibanica (cheese and egg pie), kajmak (fresh dairy cream), and various slow-cooked lamb and pork dishes are among the most characteristic foods. Serbian plum brandy (šljivovica, the national drink) is among the finest fruit brandies in the world and is an essential part of every celebration and gathering — Serbian custom dictates that a glass of šljivovica accompanies almost every significant moment in life.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Serbia" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

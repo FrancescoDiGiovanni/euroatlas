@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Spain — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="italy.html">← Prev</a><a class="nav-a" href="ukraine.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇪🇸</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Spain</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Madrid</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">47.9 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">505,990 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Spanish</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">1.4 trillion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1492</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Spain is the world's largest producer of olive oil, accounting for 45% of global production.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Spain</h2>
+  <p>Spain is a country of extraordinary historical depth and cultural richness, occupying most of the Iberian Peninsula at the southwestern edge of Europe. For over a millennium it has been a crucible of civilisations — Phoenician traders, Greek colonists, Roman engineers, Visigothic kings, Moorish scholars and Christian crusaders have all left indelible marks on its landscape, architecture, language and culture. The result is a country of astonishing complexity, where a Moorish palace stands beside a Gothic cathedral beside a Roman aqueduct beside a modernist skyscraper.</p>
+<p>The period of Moorish rule from 711 to 1492 — known as Al-Andalus — produced one of the medieval world's great civilisations. While much of Christian Europe languished in comparative darkness, Moorish Córdoba was Europe's largest city, a centre of philosophy, mathematics, astronomy, medicine and poetry where Muslim, Jewish and Christian scholars collaborated. The Alhambra palace in Granada, built in the 13th and 14th centuries, is one of the world's most exquisite examples of Islamic architecture, with its intricate geometric tilework, carved plaster arabesques and harmonious gardens. The Great Mosque of Córdoba (the Mezquita) — now a cathedral — with its forest of 856 columns, is among Europe's most breathtaking interior spaces.</p>
+<p>Spain built one of history's greatest empires, spreading the Spanish language across much of the Americas, the Philippines and Equatorial Guinea. Today Spanish is spoken by over 500 million people worldwide as a first language, making it the second most widely spoken native language after Mandarin Chinese. Spanish art produced some of history's greatest masters: Velázquez (Las Meninas), Goya (The Third of May 1808), El Greco, Joan Miró, Salvador Dalí — whose surrealist imagination produced works of extraordinary dreamlike power — and Pablo Picasso, who revolutionised modern art with Cubism and whose Guernica is perhaps the most powerful anti-war painting ever created.</p>
+<p>Antoni Gaudí, the Catalan architect who designed Barcelona's extraordinary Sagrada Família (still under construction after 140 years), Park Güell and Casa Batlló, created a body of work unlike anything else in the world. Spain is the world's second most visited tourist destination, receiving over 80 million visitors annually. Its appeal is enormous: the sun-drenched beaches of the Costa del Sol and the Canary Islands; the vibrant culture of Barcelona, Madrid, Seville and Valencia; the medieval cities of Toledo, Segovia (with its magnificent Roman aqueduct) and Santiago de Compostela — the endpoint of the famous Camino pilgrimage route, walked by hundreds of thousands each year.</p>
+<p>Spanish cuisine is a UNESCO Intangible Cultural Heritage and has produced some of the world's most innovative chefs. Ferran Adrià's elBulli restaurant near Barcelona, repeatedly voted the world's best, pioneered molecular gastronomy and inspired a generation of chefs worldwide. Paella (from Valencia), gazpacho (from Andalusia), jamón ibérico (acorn-fed cured ham), pintxos (Basque bar snacks) and churros with hot chocolate reflect the country's extraordinary regional culinary diversity. Spain produces 45% of the world's olive oil — more than any other country — and is the world's third-largest wine producer.</p>
+<p>Spain has remarkable internal cultural diversity: the Basque Country with its unique language (Euskera, unrelated to any other language on Earth), Catalonia with its strong cultural and linguistic identity (Catalan is spoken by over nine million people), Galicia with its Celtic heritage and bagpipe music tradition, and the Balearic and Canary Islands each with their own distinct characters. Flamenco, the passionate dance and music tradition of Andalusia — recognised as a UNESCO Intangible Cultural Heritage — is one of the world's great performing arts, and bullfighting, though controversial and declining, remains a legally protected cultural tradition in many regions.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Spain" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Switzerland — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="austria.html">← Prev</a><a class="nav-a" href="serbia.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇨🇭</span>
+  <div class="sub-tag">Central Europe</div>
+  <h1>Switzerland</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Bern</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">8.7 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">41,285 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Swiss Franc (CHF)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">German, French, Italian, Romansh</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">800 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1291</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Central Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Switzerland has been neutral in all wars since 1815 — the longest-standing neutrality in the world.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Switzerland</h2>
+  <p>Switzerland is a small, wealthy, multilingual country at the heart of Europe, famous for its precision engineering, banking, chocolate, cheese, neutrality and spectacular Alpine scenery. Despite covering just 41,285 square kilometres, Switzerland contains extraordinary geographical diversity: the glaciated peaks and ski resorts of the Alps (covering approximately 60% of the country), the rolling plateau of the Mittelland where most of the population lives, and the Mediterranean-influenced lakes of Ticino in the south. The country shares borders with Germany, France, Italy, Austria and Liechtenstein — and its four official languages (German, French, Italian and Romansh) reflect this position at the cultural crossroads of Europe.</p>
+<p>Switzerland has maintained political neutrality for over 200 years — since 1815, when the Congress of Vienna recognised Swiss perpetual neutrality — making it the country with the world's longest-standing and most respected neutrality. This neutrality has made Switzerland the home of many of the world's most important international organisations: the Red Cross (founded in Geneva in 1863 by Henri Dunant, who won the first Nobel Peace Prize), the World Health Organisation, the World Trade Organisation, the UN Human Rights Council, the International Labour Organisation and many others are all headquartered in Geneva or Zurich. The Large Hadron Collider at CERN near Geneva — the world's largest and most powerful particle accelerator, which discovered the Higgs boson in 2012 — is perhaps the world's most ambitious scientific project.</p>
+<p>Switzerland's watchmaking industry — centred on the Jura arc region — is legendary worldwide. Brands including Rolex, Patek Philippe, Audemars Piguet, IWC, Breguet and TAG Heuer represent centuries of precision craftsmanship. Swiss watches account for over half the world's watch exports by value, despite Switzerland producing less than 2% by volume. The Swiss pharmaceutical and chemical industries — home to global giants Novartis, Roche, Nestlé and ABB — are equally important, making Switzerland consistently the country with the highest GDP per capita among larger European nations.</p>
+<p>The Swiss Alps attract millions of skiers, snowboarders and mountaineers annually. Zermatt, in the shadow of the iconic Matterhorn (4,478 metres) — its perfect pyramid of rock and ice perhaps the most photographed mountain in the world — is one of Europe's most glamorous ski resorts. The Jungfrau region, with Europe's highest railway station (Jungfraujoch, 3,454 metres), the Aletsch Glacier (Europe's largest at 23 kilometres) and the chocolate-box village of Grindelwald, is a UNESCO World Heritage Site. In summer, Switzerland's trails, mountain lakes and Alpine meadows carpeted with wildflowers draw hikers from around the world.</p>
+<p>Swiss culture is characterised by precision, quality and a deeply democratic civic tradition — Switzerland has direct democracy (citizens vote on referendums on specific laws and constitutional amendments several times a year, more than any other country in the world) and a federal system of 26 cantons with considerable autonomy. The country has produced remarkable creative figures: Albert Einstein developed the theory of special relativity while working as a patent clerk in Bern; Le Corbusier, one of the most influential architects of the 20th century, was Swiss-born; Carl Jung developed analytical psychology in Zurich; and writers including Max Frisch (Homo Faber), Friedrich Dürrenmatt and Robert Walser produced important literary works.</p>
+<p>Swiss cuisine reflects its linguistic and cultural diversity. Fondue (melted cheese, typically Gruyère and Emmental, into which bread is dipped) and raclette (melted cheese scraped over potatoes and pickles) are the quintessential Swiss dishes, perfect for warming mountain winters. Rösti (crispy shredded potato cake) is associated with German-speaking Switzerland. Zürcher Geschnetzeltes (veal strips in cream sauce with mushrooms and white wine), Basler Mehlsuppe (flour soup) and the remarkable range of Swiss breads and pastries reflect the country's culinary diversity. Swiss chocolate — Lindt, Toblerone, Frey — is world-famous, and Switzerland produces approximately 180,000 tonnes of chocolate per year, much of it for export to a chocolate-hungry world.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Switzerland" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

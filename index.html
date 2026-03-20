@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>EuroAtlas — Explore Europe</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+
+/* HERO */
+.hero{min-height:100vh;background:
+  radial-gradient(ellipse at 15% 50%,rgba(0,51,153,.2) 0,transparent 55%),
+  radial-gradient(ellipse at 85% 20%,rgba(201,147,58,.12) 0,transparent 50%),
+  radial-gradient(ellipse at 50% 80%,rgba(42,157,143,.1) 0,transparent 50%),
+  linear-gradient(160deg,#08101f 0,#0b1728 55%,#08101f 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:4rem 2rem;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.05) 1px,transparent 1px),
+                    radial-gradient(circle,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:60px 60px,30px 30px;background-position:0 0,15px 15px;pointer-events:none;}
+.eu-stars{font-size:3.5rem;margin-bottom:1rem;display:block;animation:float 6s ease-in-out infinite;
+  filter:drop-shadow(0 0 28px rgba(0,102,255,.5));}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(3rem,8vw,7rem);
+  font-weight:900;line-height:.95;color:var(--white);margin-bottom:.3em;}
+.hero h1 span{color:var(--gold);font-style:italic;}
+.hero-sub{font-size:1.05rem;color:var(--muted);max-width:520px;margin:1.2rem auto 2.5rem;
+  line-height:1.75;font-weight:300;}
+.hero-stats{display:flex;gap:2.5rem;justify-content:center;flex-wrap:wrap;}
+.stat-num{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:700;
+  color:var(--gold-l);display:block;}
+.stat-lbl{font-size:.73rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  color:var(--muted);font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;
+  animation:pulse 2s ease-in-out infinite;}
+.scroll-hint::after{content:' ↓';}
+@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+
+/* STICKY NAV */
+.sticky{background:rgba(11,17,32,.85);border-bottom:1px solid rgba(255,255,255,.07);
+  position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.sticky-inner{max-width:1200px;margin:0 auto;padding:0 2rem;display:flex;overflow-x:auto;scrollbar-width:none;}
+.sticky-inner::-webkit-scrollbar{display:none;}
+.rbtn{padding:.95rem 1.3rem;background:none;border:none;color:var(--muted);
+  font-family:'DM Sans',sans-serif;font-size:.83rem;font-weight:500;cursor:pointer;
+  white-space:nowrap;letter-spacing:.03em;border-bottom:2px solid transparent;
+  transition:color .2s,border-color .2s;}
+.rbtn:hover,.rbtn.active{color:var(--gold-l);border-bottom-color:var(--gold);}
+
+/* FACTS BELT */
+.belt{background:linear-gradient(90deg,rgba(0,51,153,.12),rgba(201,147,58,.1),rgba(0,51,153,.12));
+  border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);
+  padding:2.5rem 2rem;}
+.belt-inner{max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1.8rem;text-align:center;}
+.bi{font-size:1.9rem;margin-bottom:.4rem;display:block;}
+.bn{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:900;
+  color:var(--gold-l);line-height:1;margin-bottom:.3rem;}
+.bd{font-size:.8rem;color:var(--muted);font-weight:300;}
+
+/* MAIN SECTION */
+section{max-width:1200px;margin:0 auto;padding:4rem 2rem;}
+.slbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);
+  margin-bottom:.7rem;font-weight:500;}
+.stitle{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);
+  font-weight:700;color:var(--white);margin-bottom:.4em;line-height:1.15;}
+.stitle em{color:var(--gold);font-style:italic;}
+.sdesc{color:var(--muted);font-size:.98rem;line-height:1.7;max-width:560px;
+  margin-bottom:2.5rem;font-weight:300;}
+
+/* SEARCH */
+.search{margin-bottom:1.8rem;}
+.search input{width:100%;max-width:460px;padding:.8rem 1.2rem;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:10px;color:var(--sand);font-family:'DM Sans',sans-serif;
+  font-size:.93rem;outline:none;transition:border-color .2s;}
+.search input::placeholder{color:var(--muted);}
+.search input:focus{border-color:var(--gold);}
+
+/* GRID */
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:1.1rem;}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:14px;padding:1.4rem;display:flex;flex-direction:column;
+  transition:transform .25s,border-color .25s,background .25s;position:relative;overflow:hidden;}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,#003399,var(--gold));opacity:0;transition:opacity .25s;}
+.card:hover{transform:translateY(-4px);border-color:rgba(201,147,58,.3);
+  background:rgba(255,255,255,.07);}
+.card:hover::before{opacity:1;}
+.c-rank{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+  color:var(--muted);margin-bottom:.45rem;}
+.c-flag{font-size:2rem;margin-bottom:.5rem;display:block;}
+.c-name{font-family:'Playfair Display',serif;font-size:1.12rem;font-weight:700;
+  color:var(--white);margin-bottom:.15rem;}
+.c-sub{font-size:.66rem;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);
+  margin-bottom:.65rem;font-weight:500;}
+.c-facts{list-style:none;flex:1;display:flex;flex-direction:column;gap:.28rem;margin-bottom:.7rem;}
+.c-facts li{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;
+  padding-bottom:.28rem;border-bottom:1px solid rgba(255,255,255,.05);font-weight:300;}
+.c-facts li strong{color:var(--sand);font-weight:400;}
+.c-wow{font-size:.73rem;color:rgba(42,157,143,.9);font-weight:400;line-height:1.4;
+  margin-bottom:.6rem;font-style:italic;border-left:2px solid rgba(42,157,143,.4);
+  padding-left:.6rem;}
+.c-cta{font-size:.78rem;color:var(--gold);font-weight:500;margin-top:auto;}
+
+/* PAGINATION */
+.pinfo{text-align:center;color:var(--muted);font-size:.86rem;margin-top:1.4rem;}
+#load-btn{display:block;margin:1.8rem auto 0;padding:.85rem 2.4rem;
+  background:transparent;border:1px solid rgba(201,147,58,.45);color:var(--gold-l);
+  font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:500;border-radius:10px;
+  cursor:pointer;transition:background .2s,border-color .2s;}
+#load-btn:hover{background:rgba(201,147,58,.1);border-color:var(--gold);}
+#load-btn:disabled{opacity:.3;pointer-events:none;}
+
+/* MAP SECTION */
+.map-section{background:rgba(255,255,255,.02);border-top:1px solid rgba(255,255,255,.06);
+  border-bottom:1px solid rgba(255,255,255,.06);padding:3rem 2rem;}
+.map-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+@media(max-width:600px){.map-inner{grid-template-columns:1fr;}}
+.map-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);
+  border-radius:14px;padding:1.5rem;}
+.map-card h3{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--white);
+  margin-bottom:.8rem;}
+.map-card p{font-size:.85rem;color:var(--muted);line-height:1.7;font-weight:300;}
+.mc-num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:900;
+  color:var(--gold-l);margin-bottom:.3rem;}
+
+footer{text-align:center;padding:2.5rem 2rem;color:var(--muted);font-size:.8rem;
+  border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.1),transparent);margin:0 2rem;}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="eu-stars">🇪🇺</span>
+  <h1>Discover<br><span>Europe</span></h1>
+  <p class="hero-sub">A visual guide to all 44 European nations — from the Arctic Circle to the Mediterranean, from the Atlantic to the Caucasus.</p>
+  <div class="hero-stats">
+    <div><span class="stat-num">44</span><span class="stat-lbl">Nations</span></div>
+    <div><span class="stat-num">748M</span><span class="stat-lbl">People</span></div>
+    <div><span class="stat-num">10.5M km²</span><span class="stat-lbl">Land Area</span></div>
+    <div><span class="stat-num">24</span><span class="stat-lbl">EU Languages</span></div>
+  </div>
+  <div class="scroll-hint">Scroll to explore</div>
+</div>
+
+<!-- NAV -->
+<div class="sticky">
+  <div class="sticky-inner">
+    <button class="rbtn active" data-f="all">🌐 All</button>
+    <button class="rbtn" data-f="Caucasus">Caucasus</button><button class="rbtn" data-f="Central Europe">Central Europe</button><button class="rbtn" data-f="Eastern Europe">Eastern Europe</button><button class="rbtn" data-f="Northern Eurasia">Northern Eurasia</button><button class="rbtn" data-f="Northern Europe">Northern Europe</button><button class="rbtn" data-f="Southern Europe">Southern Europe</button><button class="rbtn" data-f="Western Europe">Western Europe</button>
+  </div>
+</div>
+
+<!-- BELT -->
+<div class="belt">
+  <div class="belt-inner">
+    <div><span class="bi">🏔️</span><div class="bn">Mont Blanc</div><div class="bd">4,808m — highest peak in Western Europe (France/Italy)</div></div>
+    <div><span class="bi">🌊</span><div class="bn">17,098</div><div class="bd">km² — Russia's area, the world's largest country</div></div>
+    <div><span class="bi">🏛️</span><div class="bn">301 CE</div><div class="bd">San Marino founded — Europe's oldest republic</div></div>
+    <div><span class="bi">🍷</span><div class="bn">8,000 yr</div><div class="bd">Georgia's wine tradition — the world's oldest</div></div>
+    <div><span class="bi">⭐</span><div class="bn">58</div><div class="bd">UNESCO sites in Italy — more than any other country</div></div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<section>
+  <div class="slbl">Browse European Nations</div>
+  <h2 class="stitle">All <em>44 Countries</em></h2>
+  <p class="sdesc">Sorted by population. Click any country card to open its dedicated page with detailed facts and history.</p>
+  <div class="search"><input type="text" id="q" placeholder="🔍  Search by country name..."></div>
+  <div id="grid"></div>
+  <p class="pinfo" id="pinfo"></p>
+  <button id="load-btn">Show more countries ↓</button>
+</section>
+
+<div class="divider"></div>
+
+<!-- INFO CARDS -->
+<div class="map-section">
+  <div style="max-width:1200px;margin:0 auto;padding:0 2rem 2rem;">
+    <div class="slbl">European Geography</div>
+    <h2 class="stitle">A Continent of <em>Contrasts</em></h2>
+    <p class="sdesc" style="margin-bottom:2rem;">Europe spans from the Arctic in the north to the Mediterranean in the south — a continent of extraordinary cultural, linguistic and geographic diversity packed into a relatively small area.</p>
+  </div>
+  <div class="map-inner" style="max-width:1200px;margin:0 auto;">
+    <div class="map-card">
+      <h3>🌍 Geographic Extremes</h3>
+      <p>Europe's northernmost point is Cape Nordkinn in Norway (71°N). Its southernmost is Punta de Tarifa in Spain (36°N). The continent spans 10 time zones from the Azores to the Russian Far East. Its longest river, the Volga, flows 3,531 km through Russia.</p>
+    </div>
+    <div class="map-card">
+      <h3>🗣️ Language Diversity</h3>
+      <p>Europe is home to over 200 languages from three main families: Indo-European (Romance, Germanic, Slavic), Finno-Ugric (Finnish, Hungarian, Estonian), and Turkic (Turkish, Azerbaijani). Albanian, Greek, Armenian and Georgian are each unique language families with no living close relatives.</p>
+    </div>
+    <div class="map-card">
+      <h3>⚖️ Smallest Nations</h3>
+      <div class="mc-num">5</div>
+      <p>Vatican City (0.44 km²), Monaco (2 km²), San Marino (61 km²), Liechtenstein (160 km²) and Andorra (468 km²) are five of the world's smallest states — all located in Europe. Together they cover less area than a medium-sized city.</p>
+    </div>
+    <div class="map-card">
+      <h3>🏆 World Firsts</h3>
+      <p>Europe gave the world the first democracy (Athens, 507 BCE), the first university (Bologna, 1088), the first printed book (Mainz, 1455), the internet's predecessor (CERN, 1989), and the first country to legalise same-sex marriage (Netherlands, 2001). Europe continues to pioneer social, technological and cultural innovation.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Made with ❤️ for geography enthusiasts · <strong>EuroAtlas</strong> · Click any nation for its dedicated page</p>
+</footer>
+
+<script>
+const DATA = [{"id": "russia", "flag": "\ud83c\uddf7\ud83c\uddfa", "name": "Russia", "sub": "Northern Eurasia", "capital": "Moscow", "pop": 144400000, "area": 17098242, "currency": "Russian Ruble (\u20bd)", "wow": "Lake Baikal holds 20% of the world's unfrozen surface fresh water."}, {"id": "germany", "flag": "\ud83c\udde9\ud83c\uddea", "name": "Germany", "sub": "Central Europe", "capital": "Berlin", "pop": 84100000, "area": 357114, "currency": "Euro (\u20ac)", "wow": "Germany has over 1,500 different beer varieties brewed by more than 1,300 breweries."}, {"id": "france", "flag": "\ud83c\uddeb\ud83c\uddf7", "name": "France", "sub": "Western Europe", "capital": "Paris", "pop": 68400000, "area": 551695, "currency": "Euro (\u20ac)", "wow": "France is the world's most visited country, with nearly 90 million tourists per year."}, {"id": "united-kingdom", "flag": "\ud83c\uddec\ud83c\udde7", "name": "United Kingdom", "sub": "Northern Europe", "capital": "London", "pop": 67300000, "area": 242495, "currency": "British Pound (\u00a3)", "wow": "The UK has the world's oldest public railway, dating back to 1825."}, {"id": "italy", "flag": "\ud83c\uddee\ud83c\uddf9", "name": "Italy", "sub": "Southern Europe", "capital": "Rome", "pop": 59400000, "area": 301340, "currency": "Euro (\u20ac)", "wow": "Italy has more UNESCO World Heritage Sites than any other country: 58 and counting."}, {"id": "spain", "flag": "\ud83c\uddea\ud83c\uddf8", "name": "Spain", "sub": "Southern Europe", "capital": "Madrid", "pop": 47900000, "area": 505990, "currency": "Euro (\u20ac)", "wow": "Spain is the world's largest producer of olive oil, accounting for 45% of global production."}, {"id": "ukraine", "flag": "\ud83c\uddfa\ud83c\udde6", "name": "Ukraine", "sub": "Eastern Europe", "capital": "Kyiv", "pop": 41130000, "area": 603550, "currency": "Ukrainian Hryvnia (\u20b4)", "wow": "Ukraine's black soil (chernozem) covers 25% of the world's most fertile agricultural land."}, {"id": "poland", "flag": "\ud83c\uddf5\ud83c\uddf1", "name": "Poland", "sub": "Central Europe", "capital": "Warsaw", "pop": 37700000, "area": 312696, "currency": "Polish Zloty (PLN)", "wow": "Poland's Wieliczka Salt Mine has been mined continuously since the 13th century."}, {"id": "romania", "flag": "\ud83c\uddf7\ud83c\uddf4", "name": "Romania", "sub": "Eastern Europe", "capital": "Bucharest", "pop": 18800000, "area": 238397, "currency": "Romanian Leu (RON)", "wow": "Romania's Danube Delta is home to over 300 species of birds and 45 species of freshwater fish."}, {"id": "netherlands", "flag": "\ud83c\uddf3\ud83c\uddf1", "name": "Netherlands", "sub": "Western Europe", "capital": "Amsterdam", "pop": 17900000, "area": 41543, "currency": "Euro (\u20ac)", "wow": "The Netherlands is the world's second-largest food exporter, after the United States."}, {"id": "belgium", "flag": "\ud83c\udde7\ud83c\uddea", "name": "Belgium", "sub": "Western Europe", "capital": "Brussels", "pop": 11600000, "area": 30528, "currency": "Euro (\u20ac)", "wow": "Belgium has over 1,500 distinct beer varieties \u2014 more types of beer per capita than any country."}, {"id": "czech", "flag": "\ud83c\udde8\ud83c\uddff", "name": "Czech Republic", "sub": "Central Europe", "capital": "Prague", "pop": 10900000, "area": 78866, "currency": "Czech Koruna (CZK)", "wow": "The Czech Republic has the highest beer consumption per capita in the world."}, {"id": "sweden", "flag": "\ud83c\uddf8\ud83c\uddea", "name": "Sweden", "sub": "Northern Europe", "capital": "Stockholm", "pop": 10500000, "area": 450295, "currency": "Swedish Krona (SEK)", "wow": "Sweden has more islands than any European country: over 220,000."}, {"id": "greece", "flag": "\ud83c\uddec\ud83c\uddf7", "name": "Greece", "sub": "Southern Europe", "capital": "Athens", "pop": 10400000, "area": 131957, "currency": "Euro (\u20ac)", "wow": "Greece controls the world's largest merchant shipping fleet by tonnage."}, {"id": "portugal", "flag": "\ud83c\uddf5\ud83c\uddf9", "name": "Portugal", "sub": "Southern Europe", "capital": "Lisbon", "pop": 10300000, "area": 92212, "currency": "Euro (\u20ac)", "wow": "Portuguese explorer Ferdinand Magellan led the first circumnavigation of the Earth (1519\u20131522)."}, {"id": "hungary", "flag": "\ud83c\udded\ud83c\uddfa", "name": "Hungary", "sub": "Central Europe", "capital": "Budapest", "pop": 9700000, "area": 93028, "currency": "Hungarian Forint (HUF)", "wow": "Budapest has the largest thermal bath system in the world, with over 100 natural hot springs."}, {"id": "belarus", "flag": "\ud83c\udde7\ud83c\uddfe", "name": "Belarus", "sub": "Eastern Europe", "capital": "Minsk", "pop": 9400000, "area": 207600, "currency": "Belarusian Ruble (BYR)", "wow": "Bia\u0142owie\u017ca Forest, on the Belarus-Poland border, is Europe's last and largest primeval forest."}, {"id": "austria", "flag": "\ud83c\udde6\ud83c\uddf9", "name": "Austria", "sub": "Central Europe", "capital": "Vienna", "pop": 9100000, "area": 83871, "currency": "Euro (\u20ac)", "wow": "Vienna was consistently ranked the world's most liveable city for a decade running."}, {"id": "switzerland", "flag": "\ud83c\udde8\ud83c\udded", "name": "Switzerland", "sub": "Central Europe", "capital": "Bern", "pop": 8700000, "area": 41285, "currency": "Swiss Franc (CHF)", "wow": "Switzerland has been neutral in all wars since 1815 \u2014 the longest-standing neutrality in the world."}, {"id": "serbia", "flag": "\ud83c\uddf7\ud83c\uddf8", "name": "Serbia", "sub": "Southern Europe", "capital": "Belgrade", "pop": 6800000, "area": 77474, "currency": "Serbian Dinar (RSD)", "wow": "Nikola Tesla, who invented AC electricity powering the modern world, was born in Serbia."}, {"id": "denmark", "flag": "\ud83c\udde9\ud83c\uddf0", "name": "Denmark", "sub": "Northern Europe", "capital": "Copenhagen", "pop": 5900000, "area": 42924, "currency": "Danish Krone (DKK)", "wow": "Denmark generates over 50% of its electricity from wind power \u2014 a world record for a full nation."}, {"id": "finland", "flag": "\ud83c\uddeb\ud83c\uddee", "name": "Finland", "sub": "Northern Europe", "capital": "Helsinki", "pop": 5600000, "area": 338424, "currency": "Euro (\u20ac)", "wow": "Finland has the world's most stable and trusted education system, consistently #1 in PISA rankings."}, {"id": "slovakia", "flag": "\ud83c\uddf8\ud83c\uddf0", "name": "Slovakia", "sub": "Central Europe", "capital": "Bratislava", "pop": 5500000, "area": 49035, "currency": "Euro (\u20ac)", "wow": "Slovakia produces more cars per capita than any other country in the world."}, {"id": "norway", "flag": "\ud83c\uddf3\ud83c\uddf4", "name": "Norway", "sub": "Northern Europe", "capital": "Oslo", "pop": 5400000, "area": 385207, "currency": "Norwegian Krone (NOK)", "wow": "Norway's sovereign wealth fund is the world's largest, worth over $1.4 trillion."}, {"id": "ireland", "flag": "\ud83c\uddee\ud83c\uddea", "name": "Ireland", "sub": "Northern Europe", "capital": "Dublin", "pop": 5100000, "area": 70273, "currency": "Euro (\u20ac)", "wow": "Four Irish writers have won the Nobel Prize in Literature \u2014 more than most much larger nations."}, {"id": "croatia", "flag": "\ud83c\udded\ud83c\uddf7", "name": "Croatia", "sub": "Southern Europe", "capital": "Zagreb", "pop": 3900000, "area": 56594, "currency": "Euro (\u20ac)", "wow": "The necktie was invented in Croatia \u2014 Croatian soldiers in the 17th century inspired Parisian fashion."}, {"id": "georgia", "flag": "\ud83c\uddec\ud83c\uddea", "name": "Georgia", "sub": "Caucasus", "capital": "Tbilisi", "pop": 3700000, "area": 69700, "currency": "Georgian Lari (GEL)", "wow": "Georgia is the birthplace of wine \u2014 the world's oldest winery was discovered here, dating to 6,000 BCE."}, {"id": "bosnia", "flag": "\ud83c\udde7\ud83c\udde6", "name": "Bosnia and Herzegovina", "sub": "Southern Europe", "capital": "Sarajevo", "pop": 3300000, "area": 51197, "currency": "Convertible Mark (BAM)", "wow": "Sarajevo is the only European capital city where a mosque, Catholic church, Orthodox church and synagogue all stand within 500m of each other."}, {"id": "albania", "flag": "\ud83c\udde6\ud83c\uddf1", "name": "Albania", "sub": "Southern Europe", "capital": "Tirana", "pop": 2800000, "area": 28748, "currency": "Albanian Lek (ALL)", "wow": "Albania has over 750,000 concrete bunkers \u2014 one for every 4 citizens \u2014 built during communist isolation."}, {"id": "lithuania", "flag": "\ud83c\uddf1\ud83c\uddf9", "name": "Lithuania", "sub": "Northern Europe", "capital": "Vilnius", "pop": 2800000, "area": 65300, "currency": "Euro (\u20ac)", "wow": "Lithuanian is the most archaic living language in the world \u2014 closest to the original Proto-Indo-European."}, {"id": "moldova", "flag": "\ud83c\uddf2\ud83c\udde9", "name": "Moldova", "sub": "Eastern Europe", "capital": "Chi\u0219in\u0103u", "pop": 2600000, "area": 33846, "currency": "Moldovan Leu (MDL)", "wow": "Moldova's Mile\u0219tii Mici holds the Guinness World Record for the world's largest wine collection."}, {"id": "north-macedonia", "flag": "\ud83c\uddf2\ud83c\uddf0", "name": "North Macedonia", "sub": "Southern Europe", "capital": "Skopje", "pop": 2100000, "area": 25713, "currency": "Macedonian Denar (MKD)", "wow": "Lake Ohrid is one of the world's oldest lakes \u2014 estimated to be 2\u20134 million years old."}, {"id": "slovenia", "flag": "\ud83c\uddf8\ud83c\uddee", "name": "Slovenia", "sub": "Central Europe", "capital": "Ljubljana", "pop": 2100000, "area": 20273, "currency": "Euro (\u20ac)", "wow": "The olm salamander in Slovenia's Postojna Cave can survive without food for up to 10 years."}, {"id": "latvia", "flag": "\ud83c\uddf1\ud83c\uddfb", "name": "Latvia", "sub": "Northern Europe", "capital": "Riga", "pop": 1800000, "area": 64589, "currency": "Euro (\u20ac)", "wow": "Riga has the world's highest concentration of Art Nouveau architecture, with over 800 buildings."}, {"id": "kosovo", "flag": "\ud83c\uddfd\ud83c\uddf0", "name": "Kosovo", "sub": "Southern Europe", "capital": "Pristina", "pop": 1800000, "area": 10887, "currency": "Euro (\u20ac)", "wow": "Kosovo is the youngest country in Europe (2008) with the youngest population \u2014 median age just 28."}, {"id": "estonia", "flag": "\ud83c\uddea\ud83c\uddea", "name": "Estonia", "sub": "Northern Europe", "capital": "Tallinn", "pop": 1400000, "area": 45228, "currency": "Euro (\u20ac)", "wow": "Estonia was the first country in the world to hold legally binding internet voting (2005)."}, {"id": "cyprus", "flag": "\ud83c\udde8\ud83c\uddfe", "name": "Cyprus", "sub": "Southern Europe", "capital": "Nicosia", "pop": 1200000, "area": 9251, "currency": "Euro (\u20ac)", "wow": "Nicosia is the last divided capital city in the world, split by the 'Green Line' since 1974."}, {"id": "luxembourg", "flag": "\ud83c\uddf1\ud83c\uddfa", "name": "Luxembourg", "sub": "Western Europe", "capital": "Luxembourg City", "pop": 660000, "area": 2586, "currency": "Euro (\u20ac)", "wow": "Luxembourg has the highest GDP per capita of any country in the world."}, {"id": "montenegro", "flag": "\ud83c\uddf2\ud83c\uddea", "name": "Montenegro", "sub": "Southern Europe", "capital": "Podgorica", "pop": 620000, "area": 13812, "currency": "Euro (\u20ac)", "wow": "The Tara River Canyon in Montenegro is the deepest river canyon in Europe at 1,300m deep."}, {"id": "malta", "flag": "\ud83c\uddf2\ud83c\uddf9", "name": "Malta", "sub": "Southern Europe", "capital": "Valletta", "pop": 540000, "area": 316, "currency": "Euro (\u20ac)", "wow": "Malta's megalithic temples are the world's oldest free-standing stone structures \u2014 older than the pyramids."}, {"id": "iceland", "flag": "\ud83c\uddee\ud83c\uddf8", "name": "Iceland", "sub": "Northern Europe", "capital": "Reykjavik", "pop": 370000, "area": 103000, "currency": "Icelandic Kr\u00f3na (ISK)", "wow": "Iceland is the most literate nation on Earth and publishes more books per capita than any other country."}, {"id": "andorra", "flag": "\ud83c\udde6\ud83c\udde9", "name": "Andorra", "sub": "Southern Europe", "capital": "Andorra la Vella", "pop": 77000, "area": 468, "currency": "Euro (\u20ac)", "wow": "Andorra attracts over 8 million tourists per year \u2014 more than 100 times its own population of 77,000."}, {"id": "monaco", "flag": "\ud83c\uddf2\ud83c\udde8", "name": "Monaco", "sub": "Southern Europe", "capital": "Monaco", "pop": 39000, "area": 2, "currency": "Euro (\u20ac)", "wow": "Monaco is the world's most densely populated country, with 26,000 people per km\u00b2."}, {"id": "liechtenstein", "flag": "\ud83c\uddf1\ud83c\uddee", "name": "Liechtenstein", "sub": "Central Europe", "capital": "Vaduz", "pop": 38000, "area": 160, "currency": "Swiss Franc (CHF)", "wow": "Liechtenstein once went to war with 80 soldiers \u2014 and returned home with 81, having befriended an enemy along the way."}, {"id": "san-marino", "flag": "\ud83c\uddf8\ud83c\uddf2", "name": "San Marino", "sub": "Southern Europe", "capital": "San Marino", "pop": 34000, "area": 61, "currency": "Euro (\u20ac)", "wow": "San Marino, founded in 301 CE, is the world's oldest republic and has never been permanently conquered."}, {"id": "vatican", "flag": "\ud83c\uddfb\ud83c\udde6", "name": "Vatican City", "sub": "Southern Europe", "capital": "Vatican City", "pop": 800, "area": 0.44, "currency": "Euro (\u20ac)", "wow": "Vatican City is the world's smallest country: 0.44 km\u00b2 with about 800 residents."}];
+const PER = 30;
+let filter = 'all', query = '', shown = PER;
+
+function fmt(n){
+  if(n>=1e9) return (n/1e9).toFixed(2)+' B';
+  if(n>=1e6) return (n/1e6).toFixed(1)+' M';
+  return n.toLocaleString();
+}
+function fmtA(n){ return n.toLocaleString()+' km²'; }
+
+function filtered(){
+  return DATA.filter(n=>{
+    const okR = filter==='all' || n.sub===filter;
+    const okQ = n.name.toLowerCase().includes(query.toLowerCase());
+    return okR && okQ;
+  });
+}
+
+function render(){
+  const list = filtered();
+  const slice = list.slice(0, shown);
+  document.getElementById('grid').innerHTML = slice.map((n,i)=>{
+    const rank = DATA.indexOf(n)+1;
+    return `<a href="nations/${n.id}.html" class="card">
+      <div class="c-rank">#${rank} by population</div>
+      <span class="c-flag">${n.flag}</span>
+      <div class="c-name">${n.name}</div>
+      <div class="c-sub">${n.sub}</div>
+      <ul class="c-facts">
+        <li>Capital <strong>${n.capital}</strong></li>
+        <li>Population <strong>${fmt(n.pop)}</strong></li>
+        <li>Area <strong>${fmtA(n.area)}</strong></li>
+        <li>Currency <strong>${n.currency}</strong></li>
+      </ul>
+      <div class="c-wow">${n.wow}</div>
+      <span class="c-cta">View full page →</span>
+    </a>`;
+  }).join('');
+
+  document.getElementById('pinfo').textContent = `Showing ${slice.length} of ${list.length} nations`;
+  const btn = document.getElementById('load-btn');
+  if(shown >= list.length){
+    btn.disabled=true; btn.textContent='All nations shown ✓';
+  } else {
+    btn.disabled=false;
+    btn.textContent=`Show more (${Math.min(PER, list.length-shown)} more) ↓`;
+  }
+}
+
+document.querySelectorAll('.rbtn').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.rbtn').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    filter = b.dataset.f; shown = PER; render();
+  });
+});
+document.getElementById('load-btn').addEventListener('click',()=>{ shown+=PER; render(); });
+document.getElementById('q').addEventListener('input', e=>{ query=e.target.value; shown=PER; render(); });
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Greece — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="sweden.html">← Prev</a><a class="nav-a" href="portugal.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇬🇷</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Greece</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Athens</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">10.4 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">131,957 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Greek</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">220 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1821</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Greece controls the world's largest merchant shipping fleet by tonnage.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Greece</h2>
+  <p>Greece is the birthplace of Western civilisation — a claim that is not mere national pride but historical fact. Democracy, philosophy, theatre, the Olympic Games, systematic mathematics, critical history, medicine as a science and much of the intellectual framework through which the Western world has understood itself for 2,500 years all trace their origins to ancient Greece, and specifically to the extraordinary flowering of Athenian culture in the 5th century BCE. In a period of barely 100 years, a city of perhaps 300,000 people produced Aeschylus, Sophocles, Euripides and Aristophanes in drama; Socrates, Plato and Aristotle in philosophy; Herodotus and Thucydides in history; Hippocrates in medicine; Pythagoras, Euclid and Archimedes in mathematics.</p>
+<p>The Acropolis of Athens, rising above the modern city on a limestone outcrop 156 metres high, is one of the world's most powerful architectural sites. The Parthenon (447–432 BCE), dedicated to the goddess Athena and designed by Ictinus and Callicrates under the supervision of Phidias, is considered the supreme achievement of ancient Greek architecture — a mathematical perfection made tangible in marble. The building's columns are subtly curved to correct optical illusions, and the original polychrome sculpture (the Elgin Marbles, controversially housed in the British Museum) depicted scenes from Greek mythology with unprecedented naturalism and emotional power. Visiting the Acropolis at dawn before the crowds, with the city spread below and the ancient olive groves shimmering in the early light, is one of the defining experiences of European travel.</p>
+<p>Greece has 18 UNESCO World Heritage Sites. These include the archaeological sites of Olympia (birthplace of the Olympic Games in 776 BCE), Delphi (site of the most important oracle in the ancient world), Mycenae and Tiryns (Bronze Age citadels that inspired Homer's Iliad and Odyssey), and Epidaurus (with its ancient theatre renowned for its extraordinary acoustics, still used for performances today). The Meteora monasteries, built on vertiginous sandstone pillars in Thessaly in the 14th–16th centuries, are among the most dramatically sited buildings on Earth.</p>
+<p>Greece's geography is defined by the sea. It has over 11,000 kilometres of coastline — the tenth longest in the world — and approximately 6,000 islands and islets, of which 227 are inhabited. The Greek islands are among the most varied and beautiful in the Mediterranean: volcanic Santorini with its iconic white-and-blue architecture perched on caldera cliffs; the monastery-covered Mount Athos peninsula (autonomous monastic community closed to women since the 10th century); the Venetian-influenced Ionian islands of Corfu, Zakynthos and Kefalonia; and the turquoise coves and cave beaches of the Aegean.</p>
+<p>Greek cuisine is one of the foundations of the Mediterranean diet, recognised by UNESCO as an Intangible Cultural Heritage. Olive oil — Greeks consume more per capita than any other nation — is the foundation of the cuisine. Feta cheese (PDO-protected), olives, fresh Aegean seafood, lamb and goat, yoghurt, thyme honey from Hymettus mountain and fresh vegetables form the basis of dishes like moussaka, spanakopita (spinach pie), souvlaki, dolmades (stuffed vine leaves) and grilled octopus. Greek Easter (Pascha) is celebrated with greater fervour than Christmas — the midnight service in churches, with its candlelight procession and cry of "Christos Anesti!" (Christ is Risen!), is one of Europe's most moving religious ceremonies.</p>
+<p>Greece is a major maritime power with the world's largest merchant shipping fleet by tonnage — Greek-owned ships carry approximately 20% of all ocean-going trade worldwide. Shipping dynasties like Onassis (Aristotle Onassis was once the world's richest man) and Niarchos have been globally powerful for generations. The Greek Orthodox Church, one of the world's oldest Christian institutions, remains central to Greek culture and identity. Modern Greece gave the world internationally acclaimed poets like Constantine Cavafy and Odysseas Elytis (Nobel Prize, 1979), composer Mikis Theodorakis, and filmmakers like Yorgos Lanthimos (The Favourite, Poor Things).</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Greece" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

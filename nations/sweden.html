@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sweden — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="czech.html">← Prev</a><a class="nav-a" href="greece.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇸🇪</span>
+  <div class="sub-tag">Northern Europe</div>
+  <h1>Sweden</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Stockholm</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">10.5 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">450,295 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Swedish Krona (SEK)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Swedish</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">585 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1523</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Northern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Sweden has more islands than any European country: over 220,000.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Sweden</h2>
+  <p>Sweden is a Scandinavian country of extraordinary beauty and extraordinary achievements — a nation of 10.5 million people that has had an outsized impact on the world's music, design, literature, sport, welfare systems and business culture. Sweden occupies the eastern part of the Scandinavian Peninsula, stretching from the wheat fields and beech forests of Skåne in the south to the Arctic tundra, reindeer herds and midnight sun of Lapland in the north. Its landscape is characterised by dense boreal forests, thousands of lakes (almost 100,000 lakes larger than one hectare) and a deeply indented coastline with over 220,000 islands — more than any other European country.</p>
+<p>The Norse Vikings, who between approximately 793 and 1100 CE raided, traded and settled across an enormous area from Newfoundland to Constantinople, launched many of their expeditions from what is now Sweden. Swedish Vikings (known as Varangians) primarily expanded eastward — along the rivers of Russia and Ukraine, establishing trading routes connecting Scandinavia with Byzantium and the Arab world. In the 17th century, Sweden became one of Europe's great powers, with the Swedish Empire controlling much of the Baltic Sea coast including parts of modern Germany, Poland and the Baltic states. Sweden has not participated in any war since 1814 — over 200 years of peace, one of the longest records of any nation.</p>
+<p>Sweden's cultural contributions are remarkable for a nation of its size. ABBA — Agnetha, Björn, Benny and Anni-Frid — is one of the best-selling musical acts in history, with estimated sales of over 150 million records. Avicii, Swedish House Mafia and Robyn have made Sweden the world's third-largest music exporter per capita. IKEA, founded by Ingvar Kamprad in 1943, became the world's largest furniture retailer, transforming how hundreds of millions of people furnish their homes. Spotify, H&M, Minecraft (created by Markus "Notch" Persson), Ericsson and Volvo are among the Swedish companies that have shaped global business and culture.</p>
+<p>Alfred Nobel — inventor of dynamite and founder of the Nobel Prizes, the world's most prestigious scientific and humanitarian awards given annually since 1901 — was Swedish. Swedish literature has produced August Strindberg, whose plays are cornerstones of modern theatre; Selma Lagerlöf, who in 1909 became the first woman to win the Nobel Prize in Literature; Astrid Lindgren, whose Pippi Longstocking (1945) is one of the most beloved children's characters ever created; and crime writers Stieg Larsson (The Girl with the Dragon Tattoo trilogy) and Henning Mankell, who virtually created the globally popular "Nordic Noir" genre.</p>
+<p>Sweden's welfare state, developed from the 1930s onwards, became a global model for combining economic prosperity with social equality. The country has universal healthcare, free university education, generous parental leave (up to 480 days per child, sharable between parents), and one of the world's most comprehensive social safety nets. Stockholm, built on 14 islands where Lake Mälaren meets the Baltic Sea, is consistently ranked one of the world's most beautiful and liveable capital cities. Its Gamla Stan (Old Town) is one of the best-preserved medieval city centres in Europe.</p>
+<p>Swedish cuisine has been transformed in recent decades from its traditional meatballs (köttbullar), pickled herring, crispbread and gravlax into one of Europe's most exciting food scenes, led by restaurants like Frantzén (three Michelin stars). The cinnamon bun (kanelbulle) is celebrated with its own national day on 4 October. Swedish design — the Dala horse folk art symbol, the clean-lined functional aesthetic of Carl and Karin Larsson's Arts and Crafts home — and Swedish values of simplicity, quality and sustainability (lagom — just the right amount — is the guiding cultural principle) have influenced design culture worldwide.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Sweden" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

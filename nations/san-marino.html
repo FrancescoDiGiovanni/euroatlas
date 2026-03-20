@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>San Marino — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="liechtenstein.html">← Prev</a><a class="nav-a" href="vatican.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇸🇲</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>San Marino</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">San Marino</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">34,000</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">61 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Italian</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">2 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">301</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> San Marino, founded in 301 CE, is the world's oldest republic and has never been permanently conquered.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About San Marino</h2>
+  <p>San Marino is the world's oldest republic — or at least, it makes the most credible claim to that title of any surviving state. Founded according to tradition on 3 September 301 CE by a Christian stonemason named Marinus (later canonised as Saint Marinus), who fled Roman persecution and established a community of followers on the summit of Mount Titano, San Marino has maintained its independence and republican form of government for over 1,700 years. It is also the world's smallest republic, covering just 61 square kilometres and entirely surrounded by Italian territory, with a population of approximately 34,000. Despite this, it maintains a full range of governmental institutions and a proud record of independent statehood that is unmatched anywhere in the world.</p>
+<p>San Marino has never been permanently conquered — a remarkable achievement for a tiny hilltop community in one of Europe's most contested regions. Napoleon Bonaparte passed through San Marino in 1797 and reportedly considered annexing it but decided to leave it independent, admiring its ancient liberty. During the Risorgimento, San Marino sheltered many Italian patriots fleeing the authorities, including Giuseppe Garibaldi, who took refuge there in 1849 with thousands of followers and was able to escape to safety without being handed over to the pursuing Austrian and papal forces. In gratitude, Garibaldi and the new Italian state consistently respected San Marinese independence.</p>
+<p>Mount Titano, on which San Marino's capital city is built, rises dramatically from the flat Adriatic coastal plain to a height of 755 metres. Its three peaks are each topped by medieval towers — the Guaita (10th century), the Cesta (13th century) and the Montale (13th century) — connected by an ancient defensive wall that rings the mountain summit. The view from these towers on a clear day extends across the Adriatic Sea to the Dalmatian coast of Croatia — a panorama of extraordinary breadth. The historic centre of San Marino and Mount Titano were inscribed as a UNESCO World Heritage Site in 2008.</p>
+<p>San Marino's constitution, promulgated in 1600, is one of the world's oldest constitutional documents still in force. The institution of the two Captain Regents — two heads of state, always one from the political majority and one from the opposition, serving simultaneously for just six months before being replaced — is an extraordinary constitutional arrangement designed to prevent the accumulation of power by any individual. Remarkably, San Marino was one of the first countries in the world to grant women the right to vote (in 1960) and to elect women to parliament, though relatively late compared to some other democracies.</p>
+<p>San Marino's economy is based primarily on tourism (approximately 3.5 million visitors per year, mainly day-trippers from the nearby Italian Adriatic coast resort of Rimini, just 25 kilometres away), banking, manufacturing (ceramics, textiles, electronics) and the sale of postage stamps — San Marino issues extraordinarily elaborate and beautiful stamps eagerly sought by philatelists worldwide, representing a significant source of government revenue. The country is not an EU member but uses the Euro by agreement with the EU, and has the world's highest density of motor vehicles per capita, primarily because its road network is built to accommodate far more visitors than residents.</p>
+<p>Sammarinese cuisine is closely related to the cooking of the surrounding Emilia-Romagna and Marche regions of Italy. Fagioli con le cotiche (beans with pork rind, a hearty rustic stew), nidi di rondine (swallows' nests — a baked pasta roll stuffed with cured meat and cheese in a béchamel sauce, uniquely Sammarinese), torta di tre monti (Cake of the Three Towers — layers of crispy wafers filled with chocolate and hazelnut cream, decorated with the three towers, San Marino's most recognised food export) and the local wines — a light Brugneto Sangiovese and a white Biancale, both grown on the slopes of Mount Titano — complete the culinary picture. The Sammarinese artisanal tradition produces beautiful leather goods, ceramics and gold jewellery sold in the many shops of the old city.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/San_Marino" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

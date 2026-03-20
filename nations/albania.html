@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Albania — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="bosnia.html">← Prev</a><a class="nav-a" href="lithuania.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇦🇱</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Albania</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Tirana</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">2.8 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">28,748 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Albanian Lek (ALL)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Albanian</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">22 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1912</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Albania has over 750,000 concrete bunkers — one for every 4 citizens — built during communist isolation.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Albania</h2>
+  <p>Albania is a small Balkan country on the Adriatic and Ionian seas with a remarkable history of isolation, resilience and transformation. The Albanians are believed to be the direct descendants of the ancient Illyrians — an Indo-European people who inhabited the western Balkans for millennia before Greek and Roman colonisation — making them one of Europe's oldest indigenous peoples. The Albanian language, though Indo-European, is a language isolate within that family — it shares no close relatives among the European languages, making it one of the most linguistically unique tongues on the continent.</p>
+<p>Albania produced one of history's most extraordinary military figures: Gjergj Kastrioti, known as Skanderbeg (1405–1468), an Albanian nobleman who had been raised at the Ottoman court as a janissary officer but defected to lead a remarkable 25-year resistance against Ottoman expansion in Europe. Skanderbeg united the Albanian noble families and fought the Ottomans to a standstill in the mountainous Albanian terrain, defeating overwhelming forces in over 25 major battles. He is venerated as a national hero and commemorated in Tirana's main square — historians believe that had Skanderbeg's resistance not delayed the Ottoman advance, the conquest of Italy and Central Europe might have proceeded far more rapidly.</p>
+<p>Albania was one of the world's most isolated countries during communist rule under Enver Hoxha from 1944 to 1985. Hoxha's Albania broke with Yugoslavia (1948), the Soviet Union (1961) and China (1978) in succession, declaring itself the world's only truly Marxist-Leninist state and pursuing a policy of absolute self-reliance. Religion was banned in 1967 — Albania declared itself the world's first atheist state — and all churches, mosques and religious institutions were closed or repurposed. The most visible legacy of this paranoid isolation is the extraordinary network of 750,000 concrete bunkers built across the entire country — an average of one bunker for every four Albanians — designed to shelter the entire population from invasion, now one of Albania's most surreal and iconic landscape features.</p>
+<p>Since the fall of communism in 1991, Albania has undergone remarkable transformation. Tirana has been transformed from a grey communist capital into a vibrant, colourful city, its buildings painted in bold colours on the initiative of former Mayor Edi Rama (also an accomplished painter, later to become prime minister). Albania is now a NATO member and an EU candidate country. The Albanian Riviera on the Ionian coast — a series of turquoise coves, pebble beaches and clifftop villages between the Greek border and the port of Vlorë — is one of the Mediterranean's last genuinely unspoiled stretches of coastline, attracting a growing number of travellers seeking an alternative to the more crowded Adriatic and Aegean resorts.</p>
+<p>The UNESCO World Heritage Site of Butrint, in the far south, contains layer upon layer of human history: a Greek colony founded in the 7th century BCE, then Roman (with extraordinary theatre and bath complexes), then Byzantine, then Venetian, before being abandoned to the forest and rediscovered by archaeologists in the 20th century. The site is like an accidental time capsule of 2,500 years of Mediterranean civilisation compressed into a single peninsula. The Accursed Mountains (Bjeshkët e Namuna / Prokletije) in the north of the country are one of Europe's last true wilderness areas — a landscape of soaring limestone peaks, glacial lakes and traditional mountain villages where ancient Albanian customary law (the Kanun of Lekë Dukagjini) still influences daily life in some communities.</p>
+<p>Albanian cuisine reflects the country's Mediterranean and Balkan influences. Byrek (a flaky pastry filled with cheese, spinach or meat), tavë kosi (a baked lamb and yoghurt dish from the city of Elbasan), fresh seafood from the Adriatic and Ionian coasts, and the extraordinary raki (distilled grape or fruit spirit) are characteristic of the cuisine. Albania is 58% Muslim, 17% Catholic and 7% Orthodox Christian but is notable for its tradition of religious tolerance — a legacy of centuries of Ottoman pluralism and the forced secularism of the communist era that Albanians have turned into a point of genuine national pride, enshrined in the phrase "The religion of Albanians is Albanianism," attributed to the 19th-century poet Pashko Vasa.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Albania" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

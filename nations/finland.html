@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Finland — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="denmark.html">← Prev</a><a class="nav-a" href="slovakia.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇫🇮</span>
+  <div class="sub-tag">Northern Europe</div>
+  <h1>Finland</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Helsinki</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">5.6 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">338,424 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Finnish, Swedish</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">276 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1917</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Northern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Finland has the world's most stable and trusted education system, consistently #1 in PISA rankings.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Finland</h2>
+  <p>Finland is a Nordic country of exceptional natural beauty, extraordinary cultural distinctiveness and remarkable social achievement, occupying the northeastern corner of Europe. Finland covers 338,424 square kilometres, of which approximately 10% is covered by water — the country has over 188,000 lakes, more lakes per square kilometre than almost anywhere on Earth, giving it the nickname the "Land of a Thousand Lakes," though the real number is far greater. Vast boreal forests (taiga) cover approximately 70% of the land, making Finland one of Europe's most forested countries and a major producer of timber and forest products.</p>
+<p>The Finnish language is one of Europe's most fascinating. Belonging to the Finno-Ugric language family (related to Estonian and distantly to Hungarian), it is utterly unrelated to the Indo-European languages surrounding it — Swedish, Russian, Norwegian — making Finland linguistically isolated in a way that has reinforced a powerful sense of national distinctiveness. Finnish preserves up to 15 grammatical cases, has no grammatical gender, and its phonetic consistency (every letter is pronounced exactly as written) makes it in some ways more logical than most European languages, even if it is notoriously difficult for Indo-European speakers to learn. Finland has two official languages — Finnish and Swedish — and Swedish-speaking Finns (about 5% of the population) retain full cultural and linguistic rights.</p>
+<p>Finland was the first country in the world to grant women the right to vote and to stand for election, in 1906 — 14 years before the United States. This early commitment to gender equality continues to shape Finnish society: Finland consistently has among the highest proportions of women in parliament and government. In 2019 Finland became one of the first countries in the world to be governed simultaneously by a female prime minister (Sanna Marin, then 34 — the world's youngest head of government at the time) and a female president.</p>
+<p>Finland consistently ranks at the top of global education assessments. The Finnish school system — which begins formal education only at age seven, involves no standardised testing until the end of secondary school, prioritises teacher training and autonomy, and produces outstanding academic results with remarkable equity between schools and social classes — is studied by educators worldwide as a model of excellence. Finnish universities charge no tuition fees. Jean Sibelius (1865–1957), Finland's greatest composer, wrote seven symphonies and the tone poem Finlandia — a piece that captured the Finnish spirit so powerfully it was briefly banned by the Russian Tsar. The Kalevala, the Finnish national epic compiled from oral folk poetry, was a profound inspiration to J.R.R. Tolkien in creating Middle-earth.</p>
+<p>Finnish Lapland, above the Arctic Circle, is home to the Sámi people (the indigenous inhabitants of northern Scandinavia) and offers extraordinary experiences: the midnight sun in summer, the Northern Lights dancing in winter skies, reindeer herds crossing frozen landscapes. Santa Claus's official home is declared to be in Rovaniemi, the Lapland capital, attracting hundreds of thousands of visitors each Christmas season from around the world. Finland is also home to NOKIA — which for much of the 1990s and 2000s was the world's most valuable brand and the world's largest mobile phone manufacturer — and to Rovio, creator of Angry Birds.</p>
+<p>The Finnish sauna tradition — the wood-fired sweat-steam bath central to Finnish life for thousands of years — is a UNESCO Intangible Cultural Heritage and deeply embedded in Finnish identity. There are approximately 3.3 million saunas in Finland for a population of 5.6 million — one sauna for every 1.7 people — including in offices, hotels, parliament buildings and even the Presidential Palace. The traditional practice of swimming in a cold lake immediately after the sauna, even in winter through a hole in the ice, is considered one of life's great pleasures by Finns and is embraced by an increasing number of enthusiasts worldwide for its profound health and well-being benefits.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Finland" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

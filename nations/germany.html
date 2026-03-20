@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Germany — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="russia.html">← Prev</a><a class="nav-a" href="france.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇩🇪</span>
+  <div class="sub-tag">Central Europe</div>
+  <h1>Germany</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Berlin</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">84.1 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">357,114 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">German</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">4.1 trillion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1871</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Central Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Germany has over 1,500 different beer varieties brewed by more than 1,300 breweries.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Germany</h2>
+  <p>Germany is Europe's largest economy and the fourth-largest in the world, a nation that has shaped the course of Western civilisation more profoundly than almost any other. It is the birthplace of the Protestant Reformation — Martin Luther nailed his 95 Theses to a church door in Wittenberg in 1517, fracturing the Christian world and permanently altering the course of European history — and of the movable-type printing press, invented by Johannes Gutenberg in Mainz around 1440, which democratised knowledge and transformed human civilisation by enabling the mass production of books for the first time.</p>
+<p>Germany's contributions to philosophy are unmatched: Immanuel Kant, Georg Wilhelm Friedrich Hegel, Friedrich Nietzsche, Karl Marx, Friedrich Engels, Arthur Schopenhauer and Martin Heidegger were all German. In science, Germany produced Albert Einstein (the theory of relativity), Max Planck (father of quantum mechanics), Werner Heisenberg (the uncertainty principle) and Otto Hahn (nuclear fission). In music, Johann Sebastian Bach, Ludwig van Beethoven, Johannes Brahms, Richard Wagner and Robert Schumann defined European classical music for centuries. German literature gave the world Goethe, Schiller, Thomas Mann and Hermann Hesse.</p>
+<p>Germany's modern history was defined by two world wars and the Holocaust — the systematic murder of six million Jews and millions of others by the Nazi regime under Adolf Hitler. Germany's post-war reckoning with this history — through memorials, education, legal accountability and institutional reform — is considered a model of national self-examination. Divided into capitalist West Germany and communist East Germany after 1945, the country was reunified on 3 October 1990 after the peaceful revolution that brought down the Berlin Wall on 9 November 1989 — one of the most celebrated and emotional moments in modern European history.</p>
+<p>Today Germany is a global leader in engineering, automotive manufacturing, chemicals and renewable energy. German car brands — BMW, Mercedes-Benz, Volkswagen, Porsche, Audi — are among the world's most recognised and respected. The country hosts the world's largest annual industrial trade fair, the Hannover Messe, and Oktoberfest in Munich — where six million visitors consume over seven million litres of beer in just two weeks — is the world's largest folk festival. Germany has over 1,500 breweries producing more than 1,500 distinct varieties of beer, and the Reinheitsgebot (the German Beer Purity Law of 1516) is one of the world's oldest consumer protection regulations still in effect.</p>
+<p>Germany's landscape ranges from the North Sea and Baltic coastlines in the north to the majestic Bavarian Alps in the south. The Rhine Valley, with its medieval castles and terraced vineyards producing world-class Riesling, is a UNESCO World Heritage Site. The Black Forest in Baden-Württemberg, where the fairy tales of the Brothers Grimm were collected and set, is one of Germany's most enchanting natural areas. Berlin is one of Europe's most dynamic and creative capitals — its Museum Island is a UNESCO World Heritage Site housing five world-class museums, and its vibrant street art, legendary electronic music clubs, and cosmopolitan café culture attract millions of visitors each year.</p>
+<p>Germany is home to 16 federal states (Länder), each with its own distinct culture, dialect and cuisine. Bavaria in the south, with its Alpine scenery, traditional beer gardens and ornate baroque churches, feels culturally distant from Hamburg in the north, a cosmopolitan port city with a famous harbour and one of Europe's most exciting music scenes (the Beatles famously played Hamburg's clubs in their early years). German bread culture — with over 3,200 distinct types of bread and bread rolls — is a UNESCO Intangible Cultural Heritage. Christmas markets (Weihnachtsmärkte), held across Germany from late November onwards, are among the world's most magical winter traditions, with the oldest traced back to Dresden in 1434.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Germany" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

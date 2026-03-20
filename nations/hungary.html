@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Hungary — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="portugal.html">← Prev</a><a class="nav-a" href="belarus.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇭🇺</span>
+  <div class="sub-tag">Central Europe</div>
+  <h1>Hungary</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Budapest</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">9.7 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">93,028 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Hungarian Forint (HUF)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Hungarian</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">195 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1000</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Central Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Budapest has the largest thermal bath system in the world, with over 100 natural hot springs.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Hungary</h2>
+  <p>Hungary is a landlocked Central European country with a history of extraordinary drama and cultural richness, a nation that has fought for its survival, identity and independence with remarkable tenacity against far more powerful neighbours. The Hungarian language (Magyar) belongs to the Finno-Ugric language family and is related to Finnish and Estonian but to no other major European language. This linguistic distinctiveness — shared by no neighbouring nation — reflects the Magyars' unique ethnic origins on the Eurasian steppe and has been a powerful force in preserving national identity through centuries of foreign domination.</p>
+<p>The Magyars arrived in the Carpathian Basin in 895 CE under the chieftain Árpád, having migrated westward from the Ural mountains region. Within a century, under King Stephen I (István, 997–1038), Hungary was Christianised and became one of medieval Europe's most powerful kingdoms. Stephen was canonised as a saint and is to this day the most revered figure in Hungarian history — his mummified right hand (the Holy Right) is preserved in the Basilica of St Stephen in Budapest and carried in procession every year on 20 August, Hungary's national day. At its medieval peak, the Kingdom of Hungary controlled an enormous territory stretching from the Adriatic to the Carpathians.</p>
+<p>Budapest is one of Europe's most spectacular capital cities, created from the merger of three towns — Buda, Óbuda and Pest — in 1873. Divided by the Danube, the city presents two entirely different characters: the hilly, castle-crowned west bank of Buda, with its medieval streets, Royal Palace, and Fisherman's Bastion (a neo-Romanesque terrace with panoramic views); and the flat, vibrant east bank of Pest, dominated by the magnificent Gothic Revival Parliament Building (completed 1904, one of the world's most beautiful parliaments), Andrássy Avenue (a UNESCO World Heritage boulevard of belle époque palaces) and Heroes' Square. The Budapest Metro, opened in 1896, was the world's first electric underground railway on the European continent.</p>
+<p>Budapest is the world's thermal bath capital. Over 100 natural hot springs bubble up beneath the city, and the Romans built the first baths here 2,000 years ago. The magnificent Ottoman-era Rudas, Király and Veli Bej baths were built in the 16th century during the Turkish occupation. The Széchenyi Baths in City Park — with their outdoor pools steaming in winter, their Art Nouveau domes, and their chess-playing bathers — are one of Europe's most extraordinary and enjoyable public spaces. The Gellért Baths, opened in 1918 and housed in an Art Nouveau masterpiece, are perhaps the most beautiful of all.</p>
+<p>Hungary's cultural contributions are extraordinary relative to its size. Franz Liszt, born in 1811, was the greatest pianist of the 19th century and a composer whose Hungarian Rhapsodies and orchestral tone poems were revolutionary. Béla Bartók collected and studied thousands of Hungarian, Romanian and Bulgarian folk melodies and wove them into a body of music that stands among the 20th century's finest achievements. Hungary has produced an extraordinary number of Nobel Prize laureates, including physicist and mathematician John von Neumann, considered the intellectual father of the modern computer, and biochemist Albert von Szent-Györgyi, who discovered Vitamin C.</p>
+<p>Hungarian cuisine is one of Europe's richest and most distinctive. Paprika, introduced from the Americas via the Ottoman Empire, is the spice that defines it. Goulash (gulyás) — a slow-cooked beef and vegetable stew — is the national dish and has spread across Central Europe. Lángos (deep-fried dough topped with sour cream and grated cheese), töltött káposzta (stuffed cabbage), halászlé (a fiery fisherman's soup), chimney cake (kürtőskalács — caramelised dough cooked over an open flame) and Dobos torte (a multi-layered chocolate and caramel cake invented in 1885) are among Hungary's greatest culinary achievements. Tokaji Aszú, the nobly rotten white wine from northeastern Hungary, was called the "King of Wines" by Louis XIV and remains one of the world's most prestigious sweet wines.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Hungary" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

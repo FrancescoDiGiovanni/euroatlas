@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Vatican City — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="san-marino.html">← Prev</a><span class="nav-a off">Next →</span></div>
+</div>
+<div class="hero">
+  <span class="flag">🇻🇦</span>
+  <div class="sub-tag">Southern Europe</div>
+  <h1>Vatican City</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Vatican City</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">800</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">0.44 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">Italian, Latin</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">N/A</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1929</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Southern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Vatican City is the world's smallest country: 0.44 km² with about 800 residents.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Vatican City</h2>
+  <p>Vatican City is the world's smallest country by area (0.44 square kilometres) and population (approximately 800 residents), an independent city-state enclaved entirely within the city of Rome on the right bank of the Tiber River. It is the sovereign territory of the Holy See — the supreme governing body of the Roman Catholic Church — and the residence of the Pope, who serves simultaneously as head of state of Vatican City and as the spiritual leader of approximately 1.2 billion Roman Catholics worldwide. Despite its tiny size, Vatican City wields a geopolitical, spiritual and cultural influence entirely out of proportion to its territory — few institutions in human history have shaped the course of civilisation as profoundly as the institution headquartered here.</p>
+<p>St Peter's Basilica is one of the world's greatest buildings — the largest church in Christendom, capable of holding 60,000 people, built above the traditional tomb of Saint Peter. The current basilica was built between 1506 and 1626, involving virtually every major Renaissance architect in Italy: Donato Bramante designed the original plan, Michelangelo designed the soaring dome (one of the world's largest, at 136 metres high), and Gian Lorenzo Bernini designed the magnificent elliptical piazza in front, enclosed by two sweeping colonnades of 284 columns that seem to reach out and embrace the visitor — one of the world's greatest exercises in architectural composition. Inside, Michelangelo's Pietà (1499) — carved when the artist was just 23 — depicts the Virgin Mary cradling the dead Christ in pure white Carrara marble with incomparable tenderness and technical mastery.</p>
+<p>The Sistine Chapel is home to the most famous painted ceiling in the world. Michelangelo painted it between 1508 and 1512 on commission from Pope Julius II, depicting scenes from the Book of Genesis, including the Creation of Adam — in which God's and Adam's almost-touching fingers became the defining image of the divine spark of humanity, one of the most reproduced images in the history of art. Twenty-four years later, at 66, Michelangelo returned to paint The Last Judgement on the altar wall (1536–1541) — a massive, dynamic composition of 300 figures that was both hailed as a masterpiece and controversially criticised for its nudity. The ceiling and altar wall together represent perhaps the most extraordinary sustained act of visual imagination in the history of art.</p>
+<p>The Vatican Museums, established over centuries by successive popes, house one of the world's most important art collections — approximately 70,000 works, of which around 20,000 are on display. The collection includes the Laocoön Group (a 1st-century BCE Greek marble sculpture discovered in Rome in 1506), the Apollo Belvedere, Raphael's fresco rooms (the Stanze di Raffaello, including the School of Athens — a masterpiece of Renaissance humanism depicting Plato, Aristotle and dozens of ancient Greek thinkers), and the Gallery of Maps (a 120-metre corridor lined with 40 topographical maps of Italy painted in 1580–1583). The Vatican Library, founded in 1475, contains approximately 1.1 million printed books and 75,000 manuscripts, including some of the earliest surviving copies of classical texts.</p>
+<p>The Pontifical Swiss Guard, founded in 1506 and still staffed exclusively by Swiss Catholic men between 19 and 30 years old, is the world's oldest and smallest standing army. They wear their distinctive Renaissance-design uniform (associated by popular tradition with Michelangelo) and serve as ceremonial guards and bodyguards for the Pope. The most solemn moment in their history was 6 May 1527, when 147 of the 189-man Swiss Guard died protecting Pope Clement VII during the Sack of Rome, enabling the Pope to escape through the fortified Passetto di Borgo corridor to the Castel Sant'Angelo. The anniversary is still commemorated each year as the swearing-in ceremony for new Swiss Guard recruits.</p>
+<p>The Vatican was established as an independent state by the Lateran Treaty of 11 February 1929, signed between the Holy See and the Italian government under Mussolini, resolving the 59-year "Roman Question" that had begun when Italian unification forces seized Rome in 1870. Vatican City has its own postal service (famous for its excellent stamps), radio station (Radio Vaticana, broadcasting in over 40 languages since 1931), television centre, newspaper (L'Osservatore Romano, published since 1861), pharmacy, bank (the Institute for the Works of Religion, known as the Vatican Bank), and the extraordinarily privileged experience of being, simultaneously, the centre of the world's largest religion and one of the world's smallest states.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Vatican_City" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>

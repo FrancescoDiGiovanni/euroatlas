@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ireland — EuroAtlas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#0b1120;--deep:#0e1a2e;--gold:#c9933a;--gold-l:#e8b86d;--teal:#2a9d8f;--muted:#8a9ab5;--sand:#f4ede3;--white:#fff;--eu:#003399;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--sand);overflow-x:hidden;}
+a{color:inherit;text-decoration:none;}
+</style>
+
+<style>
+.bar{background:rgba(255,255,255,.04);border-bottom:1px solid rgba(255,255,255,.07);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);}
+.bar-home{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold);font-weight:700;}
+.nav-row{display:flex;gap:.8rem;}
+.nav-a{padding:.45rem 1.1rem;border:1px solid rgba(201,147,58,.3);border-radius:6px;font-size:.82rem;color:var(--gold-l);transition:background .2s;cursor:pointer;white-space:nowrap;}
+.nav-a:hover{background:rgba(201,147,58,.12);}
+.nav-a.off{opacity:.25;pointer-events:none;}
+.hero{padding:4rem 2rem 2.5rem;max-width:960px;margin:0 auto;}
+.flag{font-size:5.5rem;display:block;margin-bottom:1rem;filter:drop-shadow(0 4px 24px rgba(0,0,0,.5));}
+.sub-tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.18em;color:var(--teal);font-weight:500;margin-bottom:.5rem;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;line-height:.95;color:var(--white);margin-bottom:1.5rem;}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.9rem;margin-bottom:2.5rem;}
+.fbox{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:12px;padding:1rem 1.2rem;}
+.flabel{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:.3rem;}
+.fval{font-size:.97rem;color:var(--gold-l);font-weight:500;}
+.wow-box{background:linear-gradient(135deg,rgba(42,157,143,.15),rgba(201,147,58,.08));border:1px solid rgba(42,157,143,.25);border-radius:14px;padding:1.3rem 1.6rem;margin-bottom:2.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.wow-icon{font-size:1.8rem;flex-shrink:0;}
+.wow-text{font-size:.9rem;color:var(--sand);line-height:1.6;font-weight:300;}
+.wow-text strong{color:var(--teal);font-weight:500;}
+.desc-wrap{max-width:960px;margin:0 auto;padding:0 2rem 5rem;}
+.desc-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;color:var(--white);margin-bottom:1.1rem;}
+.desc-wrap p{color:var(--muted);line-height:1.9;font-size:.98rem;font-weight:300;}
+.back{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.6rem;background:var(--gold);color:#111;border-radius:8px;font-size:.88rem;font-weight:600;margin-top:2.5rem;transition:background .2s;}
+.back:hover{background:var(--gold-l);}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.06);}
+footer strong{color:var(--gold);}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="bar-home" href="../index.html">🇪🇺 EuroAtlas</a>
+  <div class="nav-row"><a class="nav-a" href="norway.html">← Prev</a><a class="nav-a" href="croatia.html">Next →</a></div>
+</div>
+<div class="hero">
+  <span class="flag">🇮🇪</span>
+  <div class="sub-tag">Northern Europe</div>
+  <h1>Ireland</h1>
+  <div class="facts">
+    <div class="fbox"><div class="flabel">Capital</div><div class="fval">Dublin</div></div>
+    <div class="fbox"><div class="flabel">Population</div><div class="fval">5.1 million</div></div>
+    <div class="fbox"><div class="flabel">Area</div><div class="fval">70,273 km²</div></div>
+    <div class="fbox"><div class="flabel">Currency</div><div class="fval">Euro (€)</div></div>
+    <div class="fbox"><div class="flabel">Language(s)</div><div class="fval">English, Irish</div></div>
+    <div class="fbox"><div class="flabel">GDP (nominal)</div><div class="fval">533 billion USD</div></div>
+    <div class="fbox"><div class="flabel">Independence</div><div class="fval">1921</div></div>
+    <div class="fbox"><div class="flabel">Region</div><div class="fval">Northern Europe</div></div>
+  </div>
+  <div class="wow-box">
+    <span class="wow-icon">⭐</span>
+    <div class="wow-text"><strong>Did you know?</strong> Four Irish writers have won the Nobel Prize in Literature — more than most much larger nations.</div>
+  </div>
+</div>
+<div class="desc-wrap">
+  <h2>About Ireland</h2>
+  <p>Ireland is a small island nation with one of the world's most powerful cultural impacts relative to its size. The country has produced an extraordinary literary tradition: four Irish writers have won the Nobel Prize in Literature — William Butler Yeats (1923), George Bernard Shaw (1925), Samuel Beckett (1969) and Seamus Heaney (1995). Oscar Wilde, James Joyce, Jonathan Swift (whose Gulliver's Travels and A Modest Proposal remain among the sharpest satirical works in English), Bram Stoker, J.M. Synge, Flann O'Brien and Frank O'Connor bring the literary roll of honour to a length unmatched by most countries many times Ireland's size.</p>
+<p>James Joyce's Ulysses (1922), set in a single day (16 June 1904, celebrated worldwide as "Bloomsday") in Dublin and following the wandering thoughts of Leopold Bloom through the city's streets and pubs, is widely considered the greatest novel of the 20th century. Samuel Beckett's Waiting for Godot (1953), written in French, is perhaps the most influential play of the 20th century, a meditation on hope, meaninglessness and the human condition that spawned an entire theatrical movement. W.B. Yeats's poems ("The Second Coming," "Sailing to Byzantium") are among the most widely quoted in the English language.</p>
+<p>The Great Famine of 1845–1852, when a potato blight destroyed the staple food of the Irish poor while food continued to be exported, killed approximately one million people and caused another million to emigrate in just a few years — reducing Ireland's population by 20–25% in less than a decade. This catastrophe was the beginning of a century and a half of mass emigration that created an Irish diaspora of extraordinary size. Today there are an estimated 70–80 million people of Irish descent worldwide, including approximately 34 million Americans who identify as Irish-American — more than seven times Ireland's entire population. US presidents including Kennedy, Reagan, Clinton, Obama and Biden all have notable Irish heritage.</p>
+<p>Ireland's landscape ranges from the rugged Atlantic coastline of the west — the Cliffs of Moher rising 214 metres from the Atlantic, the limestone moonscape of the Burren in County Clare, the lake-dotted mountains of Connemara, the Aran Islands where Irish is still spoken as a first language — to the fertile green farming land of the midlands and the hills of Wicklow south of Dublin. The Giant's Causeway on the north coast of Northern Ireland — 40,000 interlocking basalt columns formed by volcanic activity 60 million years ago — is one of the world's most extraordinary geological features and a UNESCO World Heritage Site. The Rock of Cashel in Tipperary, a cluster of medieval buildings including a Romanesque chapel, Gothic cathedral and round tower on a dramatic limestone outcrop, is one of Ireland's most impressive historical monuments.</p>
+<p>Traditional Irish music (trad) — played on fiddles, tin whistles, uilleann pipes, bodhráns and flutes in informal pub sessions — is one of Europe's most vital living folk traditions, played with extraordinary energy and camaraderie in pubs from Doolin in Clare to Dingle in Kerry and across the Irish diaspora worldwide. Irish dance, made globally famous by the Riverdance phenomenon (first performed at the Eurovision Song Contest in Dublin in 1994), combines extraordinary precision of footwork with the upright, arms-fixed posture that distinguishes it from other European folk dance styles.</p>
+<p>Ireland has transformed from one of Western Europe's poorest countries in the 1980s to one of its most dynamic economies, driven by low corporate taxes that attracted US technology and pharmaceutical multinationals. Apple, Google, Meta, Twitter, LinkedIn, Airbnb and hundreds of other tech companies have European headquarters in Dublin, which has become a significant tech hub. The country adopted the Euro in 2002 and has been a committed member of the EU since 1973. The Good Friday Agreement of 1998 brought an end to the Troubles — three decades of violent conflict in Northern Ireland — and established a fragile but largely durable peace that transformed the relationship between Ireland, Northern Ireland and Britain.</p>
+  <a class="back" href="../index.html">← Back to all nations</a>
+</div>
+<footer>
+  <strong>EuroAtlas</strong> — Explore Europe ·
+  <a href="https://en.wikipedia.org/wiki/Ireland" target="_blank" style="color:var(--gold)">Wikipedia ↗</a>
+</footer>
+</body>
+</html>
